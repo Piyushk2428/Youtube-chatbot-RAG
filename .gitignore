@@ -1,6 +1,66 @@
-# gitignore template for LangChain products, e.g., LangGraph, LangSmith
-# website: https://www.langchain.com/
-# website: https://www.langchain.com/langgraph
+# ==========================================
+# LangChain & AI Specific
+# ==========================================
+# Environment secrets (API Keys)
+.env
+.env.local
+*.env
 
-# LangGraph
-.langgraph_api/
+# Local Vector Stores & Data Indexes
+chroma/
+faiss_index/
+.lancedb/
+*.db
+*.sqlite
+
+# Data directories (Store your source PDFs/TXTs here locally)
+data/
+inputs/
+documents/
+
+# LLM Caching
+.langchain_cache/
+.cache/
+
+# ==========================================
+# Standard Python Boilerplate
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# OS & IDEs
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.cursor/
